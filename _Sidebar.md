@@ -1,4 +1,4 @@
-## Sidenav
+## Navigatie Wiki
 
 Analyseren
 
