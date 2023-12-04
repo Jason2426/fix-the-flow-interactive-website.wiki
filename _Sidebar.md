@@ -6,6 +6,6 @@
 
 ### [Bouwen](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Bouwen)
 
-### [Analyse](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren)
+### [Integreren](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Integreren)
 
 ### [Testen](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Testen)
