@@ -1,11 +1,11 @@
 ## Navigatie Wiki
 
-Analyseren
+[Analyse](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren)
 
-Ontwerpen
+[Ontwerpen](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Ontwerpen)
 
-Bouwen 
+[Bouwen](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Bouwen)
 
-Integreren 
+[Analyse](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren)
 
 Testen
