@@ -10,4 +10,4 @@ Welcome to the fix-the-flow-interactive-website wiki!
 
 ### [5. Testen 🧪](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Testne)
 
-### [DoD's ☑️] 
+### [DoD's ☑️](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/DoD's)
