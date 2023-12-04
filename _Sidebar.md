@@ -10,4 +10,4 @@
 
 ### [Testen](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Testen)
 
-### [DoD's] (https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/DoD's)
+### [DoD's](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/DoD's)
