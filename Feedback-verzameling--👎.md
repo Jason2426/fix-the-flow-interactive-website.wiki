@@ -1,4 +1,4 @@
-### Sprint 2 feedback
+## Sprint 2 feedback
 
 De opdrachtgever heeft gezegd dat er goede voortgang is geboekt en er mooie designs zijn gemaakt waaronder die van mij en twee andere. Hij merkte dat we pagina's hadden gemaakt zonder het besef over hoe gebruikers de website echt zouden ervaren/gebruiken, dus stelde hij voor dat we eerst een userflow zouden maken.
 
@@ -20,7 +20,7 @@ Geen inlog of registreer uitwerken.
 
 Userflow maken (UI)[Lucidchart](https://www.lucidchart.com/pages/landing/flowchart-software?utm_source=google&utm_medium=cpc&utm_campaign=_chart_en_tier1_desktop_search_strategic_exact_&km_CPC_CampaignId=19866748684&km_CPC_AdGroupID=147236968717&km_CPC_Keyword=flowchart&km_CPC_MatchType=e&km_CPC_ExtensionID=&km_CPC_Network=g&km_CPC_AdPosition=&km_CPC_Creative=651989719905&km_CPC_TargetID=kwd-10404161&km_CPC_Country=1010543&km_CPC_Device=c&km_CPC_placement=&km_CPC_target=&gad_source=1&gclid=CjwKCAjwkY2qBhBDEiwAoQXK5WEtJU_3d3AOI5Orp2FnCVFF_rIKLkHq-DpLCO2vtt1PKVhEaHauJhoCI5UQAvD_BwE) of FigJamDe lettertype moet niet te speels zijn
 
-### Sprint 4 feedback
+## Sprint 4 feedback
  
 Je moet binnenin je stakeholders kijken naar klanten en leveranciers daar noem je pas namen op, de employees werk je dus niet uit individueel maar gegroepeert.
 
