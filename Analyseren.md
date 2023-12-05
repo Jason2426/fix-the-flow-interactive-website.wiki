@@ -11,7 +11,7 @@ Voordat je een Wireflow gaat tekenen moet je goed beschrijven wie de gebruiker i
 ### Wie is de gebruiker? 👤 
 De gebruikers zullen voornamelijk ondernemers/eigenaren van bedrijven zijn dus waarschijnlijk mensen tussen de 25-40 jaar. Het doel van de gehele site is om op een leuke manier een inzicht van zijn of haar hand & footprint te krijgen door een questionaire in te vullen dat vooral gaat over de stakeholders binnen het bedrijf en wat voor bijdrage die leveren aan de hand & footprint.
 
-### Userstory 👤 
+### Userstory 🧔‍♂️📚 
 
 **Als gebruiker wil ik per SDG een korte uitleg kunnen lezen zodat ik weet wat ze allemaal ongeveer inhouden**
 
