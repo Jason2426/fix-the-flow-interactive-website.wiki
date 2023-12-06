@@ -2,7 +2,7 @@
 
 > Userstory - Als gebruiker wil ik per SDG een korte uitleg kunnen lezen zodat ik weet wat ze allemaal inhouden.
 
-
+**Interactief element schets**
 
 ### Feedback Tweedejaars 👤 
 
