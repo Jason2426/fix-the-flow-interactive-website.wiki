@@ -8,4 +8,6 @@
 
 Arexkan : Duidelijke schets, je ziet bij iedere stap wat er gebeurd.  
 
+Krijn : Overzichtelijke schets maar niet alle situaties zijn uitgelegd bijvoorbeeld wat er met de andere buttons gebeurd als de ene dus groter word en wat voor transitie er gebeurt. 
+
 
