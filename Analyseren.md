@@ -13,10 +13,8 @@ De gebruikers zullen voornamelijk ondernemers/eigenaren van bedrijven zijn dus w
 
 ### Userstory 🧔‍♂️📚 
 
-**Als gebruiker wil ik per SDG een korte uitleg kunnen lezen zodat ik weet wat ze allemaal ongeveer inhouden**
+**Als gebruiker wil ik per SDG een korte uitleg kunnen lezen zodat ik weet wat ze allemaal inhouden**
 
-### Wireflow maken 📈 
-Figma
 
 
 
