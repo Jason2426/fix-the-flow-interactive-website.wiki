@@ -4,6 +4,15 @@ Met advies van Krijn ga ik het details en summary element gebruiken en aan de ha
 
 Live Link : [Website ](https://jason2426.github.io/fix-the-flow-interactive-website/)
 
+``` html 
+              <details>
+                  <summary>NO POVERTY</summary>
+                  <p>End poverty in all its forms everywhere.</p>
+                  <button>[x]</button>
+              </details>
+
+```
+
 ### Bronnen 🍵 
 
 Hieronder een aantal bronnen die ik heb gebruikt tijdens het bouwen
