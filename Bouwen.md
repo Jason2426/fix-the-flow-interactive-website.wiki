@@ -9,5 +9,3 @@ Live Link : [Website ](https://jason2426.github.io/fix-the-flow-interactive-webs
 Hieronder een aantal bronnen die ik heb gebruikt tijdens het bouwen
 
 * [MDN Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
-
-* [HTML5 Details and Summary Elements](https://www.youtube.com/watch?v=gPeYRBBaok0)
