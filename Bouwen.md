@@ -1,6 +1,4 @@
-## Building da site
-
-> Artikel over het gebruik van ```article en <section>``` https://forum.freecodecamp.org/t/article-vs-section/493173 
+## Building
 
 Met advies van Krijn ga ik het details en summary element gebruiken en aan de hand van Javascript de closing button werkend maken. En ook vooral met de focus op Mobile first want daar moet ik nog extra aandacht aan besteden
 
