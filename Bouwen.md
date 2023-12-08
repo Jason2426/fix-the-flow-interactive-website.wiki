@@ -26,3 +26,5 @@ Javascript
 Hieronder een aantal bronnen die ik heb gebruikt tijdens het bouwen van de Micro interactie
 
 * [MDN Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
+
+* [Javascript Variables](https://javascript.info/variables)
