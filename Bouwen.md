@@ -47,7 +47,7 @@ first.addEventListener('click', function(){
 
 ### Bronnen 🍵 
 
-Hieronder een aantal bronnen die ik heb gebruikt tijdens het bouwen van de Micro interactie
+Hieronder een aantal bronnen die ik heb gebruikt tijdens het bouwen van de interactie
 
 * [UI Events](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
 
