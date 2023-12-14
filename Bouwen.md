@@ -1,24 +1,48 @@
 ## Building ⚒️ 
 
-Met advies van Krijn ga ik het details en summary element gebruiken en aan de hand van Javascript de closing button werkend maken. En ook vooral met de focus op Mobile first want daar moet ik nog extra aandacht aan besteden.
+De user story 
 
-Live Link : [Website ](https://jason2426.github.io/fix-the-flow-interactive-website/)
+Live Link : [Website](https://jason2426.github.io/fix-the-flow-interactive-website/)
+
+De code dus tot zover
 
 ``` html 
 HTML 
 
-   <details>
-    <summary>NO POVERTY</summary>
-     <p>End poverty in all its forms everywhere.</p>
-    <button onclick="">[Sluiten]</button>
-   </details>
+   <section class="layout">
+            <button id="first">NO POVERTY</button>
+            <button id="second">ZERO HUNGER</button>
+            <button id="third">GOOD HEALTH AND WELL BEING</button>
+   </section>
+
+```
+
+```css 
+CSS 
+
+.changeSize {
+    width: 28em;
+    height: 14em;
+    transition: all 0.4s ease-in-out;
+  
+}
+.changeBack {
+    width: 7em;
+    height: 7em;
+}
 
 ```
 
 ``` js 
 Javascript
 
- document.GetElementByID
+ let first = document.querySelector('#first')
+
+first.addEventListener('click', function(){
+
+  first.classList.add('changeSize');
+})
+
 ```
 
 ### Bronnen 🍵 
