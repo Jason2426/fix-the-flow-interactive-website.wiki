@@ -8,9 +8,9 @@
 
 ![3F86BE8A-809C-4703-86CD-7A8E5486F053_1_102_a](https://github.com/Jason2426/fix-the-flow-interactive-website/assets/143999883/03814f57-3266-456b-9424-5fb90ecd1c1f)
 
-## Figma schets 👨‍💻 
+## Figma design 👨‍💻 
 
-[Figma schetsen 🎨 ✍️ ](https://www.figma.com/file/fApjsKylHSN4lhCFIOvKxQ/MobileFirstProject?type=design&node-id=58%3A108&mode=design&t=5D0r8FfZ4y5NQgBx-1)
+[Figma design 🎨 ✍️ ](https://www.figma.com/file/fApjsKylHSN4lhCFIOvKxQ/MobileFirstProject?type=design&node-id=58%3A108&mode=design&t=5D0r8FfZ4y5NQgBx-1)
 
 
 ## Feedback Tweedejaars 👤 
