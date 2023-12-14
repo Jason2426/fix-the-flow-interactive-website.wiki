@@ -49,6 +49,8 @@ first.addEventListener('click', function(){
 
 Hieronder een aantal bronnen die ik heb gebruikt tijdens het bouwen van de Micro interactie
 
-* [MDN Details disclosure element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
+* [UI Events](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events)
 
 * [Javascript Variables](https://javascript.info/variables)
+
+* [CSS Transition voor een smooth animation ](https://developer.mozilla.org/en-US/docs/Web/CSS/transition)
