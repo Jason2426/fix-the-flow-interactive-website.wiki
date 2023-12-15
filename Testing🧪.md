@@ -24,14 +24,14 @@ Scenario : Je bent een klein bedrijf in de omgeving Amsterdam en wilt graag je h
 
 ## Proef-test de scenario's 🧪 
 
+***
+
+## Test met de gebruikers 👤 
+
 Anna-Kyra : Het was niet helemaal duidelijk waar de uitleg zou komen te staan, buttons op desktop misschien met een hover en op telefoon click. 
 
 Kaan : Het is niet af moeilijk om het te beoordelen maar verder een goed idee om meer uitleg te krijgen.
 
 Tom (2de jaars) : De flow is duidelijk, misschien een aparte knop en pagina voor de SDGS en eventueel een linkje. Ook misschien een vergroot icoontje in de knop verwerken zodat de gebruiker het herkent en weet dat je erop kan drukken.
-
-***
-
-## Test met de gebruikers 👤 
 
 ***
