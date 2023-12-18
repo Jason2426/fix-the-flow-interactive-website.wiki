@@ -35,3 +35,5 @@ Kaan : Het is niet af moeilijk om het te beoordelen maar verder een goed idee om
 Tom (2de jaars) : De flow is duidelijk, misschien een aparte knop en pagina voor de SDGS en eventueel een linkje. Ook misschien een vergroot icoontje in de knop verwerken zodat de gebruiker het herkent en weet dat je erop kan drukken.
 
 ***
+
+## Test conclusie 
