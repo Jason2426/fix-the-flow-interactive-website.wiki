@@ -38,4 +38,4 @@ Tom (2de jaars) : De flow is duidelijk, misschien een aparte knop en pagina voor
 
 ## Test conclusie
 
-Uit de tests met medestudenten en docenten is gebleken dat het nog niet helemaal duidelijk is dat de SVG's buttons zijn
+Uit de tests met medestudenten en docenten is gebleken dat het nog niet helemaal duidelijk is dat de SVG's verwerkt als buttons zijn, dit is een probleem dat opgelost kan worden door bijvoorbeeld een vergroot icoon in de button te verwerken en bijvoorbeeld de tekst met uitleg te vergroten. Ook is het handig om voor desktop een hover functie toe te voegen zodat de gebruiker niet hoeft te klikken. Op mobiel is de enige optie klikken op de button. 
