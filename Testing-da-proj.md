@@ -36,4 +36,6 @@ Tom (2de jaars) : De flow is duidelijk, misschien een aparte knop en pagina voor
 
 ***
 
-Test conclusie
+## Test conclusie
+
+Uit de tests met medestudenten en docenten is gebleken dat het nog niet helemaal duidelijk is dat de SVG's buttons zijn
