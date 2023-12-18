@@ -11,7 +11,7 @@ Documenteer je testplan en de test in de Wiki en voeg bewijslast toe aan portflo
 
 ***
 
-## Userstory
+## Userstory 👤📘 
 Als gebruiker wil ik per SDG een korte uitleg/beschrijving kunnen lezen zodat ik begrijp/weet wat ze allemaal inhouden.
 
 ***
