@@ -8,7 +8,7 @@
 
 ### [Integreren 🛫 ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Integreren)
 
-### [Testen 🧪 ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Testing%F0%9F%A7%AA)
+### [Testen 🧪 ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Testing-da-proj)
 
 ### [DoD's ✅](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/DoD's)
 
