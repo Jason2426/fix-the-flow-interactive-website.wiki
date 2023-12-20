@@ -1,1 +1,15 @@
-Zero state 
+## Medestudent Jesse Leeuwerink
+
+### Wat is er ? 
+
+Homepagina die informatie over het bedrijf geeft en vervolgens zie ik een een duidelijke interactie knop wat je gaat doen. Ook is de navigatie simpel en duidelijk. 
+
+### Waar ben je ? 
+Simpelweg de homepagina en het is erg duidelijk dat het de homepagina is 
+
+### Waar kan je naartoe?  
+Ik kan duidelijk zien waar ik naar toe ga omdat er ook een duidelijke uitleg staat. 
+
+### Feedback 
+
+Navigatiebar is heel duidelijk. Misschien de tekst omwisselen de bovenste vervangen met de onderste zodat het nog duidelijker is voor de gebruiker wat die gaat doen. 
