@@ -38,7 +38,7 @@ Ik ben begonnen met het schrijven van de HTML elementen voor de homepage die op 
 </body>
 
 ```
-## Custom properties 
+## Custom properties ⚙️ 
 Na de HTML geschreven te hebben ben ik begonnen met het toevoegen van custom properties volgends de styleguide. Van Jesse heb ik geleerd dat je ook custom margins kan toevoegen en dat wel degelijk handig is. 
 > Custom properties allow a value to be defined in one place, then referenced in multiple other places so that it's easier to work with. Another benefit is readability and semantics.
 
