@@ -2,7 +2,7 @@
  
 # Inhoud 🔢 
 
-### [Analyse 🕵️](https://github.com/Jason2426/the-client-website/wiki/Analyseren-%F0%9F%94%8E)
+### [Analyse 🕵️](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren-2)
 > In de analysefase beschrijf ik wat de opdracht is en wat de einddoelen zijn voor dit project !
 ### [Ontwerpen 🎨](https://github.com/Jason2426/the-client-website/wiki/Ontwerpen-%F0%9F%8E%A8)
 > In de ontwerpfase laat ik zien hoe ik tot mijn design ben gekomen en onderbouw ik ook waarom ik voor specifieke dingen gekozen heb.
