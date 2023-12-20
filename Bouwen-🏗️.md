@@ -1,11 +1,9 @@
 ## Inhoud 📝 
-1. Begin 
-2. Custom properties 
-3. Font inladen 
-4. Header styling
-5. Main styling
+1. Begin HTML 🔰 
+2. Custom properties ⚙️ 
+3. Begin CSS 👔 
 
-## Begin 🔰 
+## Begin HTML 🔰 
 Ik ben begonnen met het schrijven van de HTML elementen voor de homepage die op de pagina zouden gaan komen. 
 > HTML First is a set of principles that aims to make building web software easier, faster, more inclusive, and more maintainable
 ``` html 
