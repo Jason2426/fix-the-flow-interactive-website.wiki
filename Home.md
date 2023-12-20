@@ -1,4 +1,6 @@
-### Welcome to the fix-the-flow-interactive-website wiki!
+## Home 🏡 
+
+## Fix the flow micro interactie 
 
 ### [1. Analyseren 🔍](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren)
 
@@ -15,3 +17,15 @@
 ### [Opdracht User Interface 📝](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-User-Interface)
 
 ### [Opdracht Zero State 0️⃣ ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-Zero-State)
+
+##  Client Website improved
+
+### 
+
+### 
+
+### 
+
+### 
+
+###
