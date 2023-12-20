@@ -17,3 +17,11 @@ Navigatiebar is heel duidelijk. Misschien de tekst omwisselen de bovenste vervan
 ### 2de Jaars Daan Carstens 
 
 Kijken of je de feedback kunt verwerken in Figma. 
+
+### 2de Jaars Siem Postmus 
+
+Duidelijke landingspage met een mooie hierarchie en een duidelijke call to action. 
+
+Bij de microinteractie bijvoorbeeld een pijl toevoegen voor het openen en dichtmaken. 
+
+Design buttons : tekst kleiner maken voor meer ruimte. 
