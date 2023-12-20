@@ -45,21 +45,26 @@ Na de HTML geschreven te hebben ben ik begonnen met het toevoegen van custom pro
 ``` css
 
 :root {
-  /* Colors */
-  --primary-bg-color: #272932;
-  --secondary-bg-color: #383A47;
-  --primary-color: #947EB0;
-  --secondary-color: #519879;
-  --accent-color: #FB8B24;
-
-  /* Font */
-  --bold-font: 'HaltonBold', sans-serif;
-  --semiBold-font: 'Light', sans-serif;
-  --regular-font: 'HaltonRegular', sans-serif;
-  --light-font: 'HaltonLight', sans-serif;
-  --text-color: #ECF8F8;
-
-  /* Margins */
-  --primary-spacing: 1em;
-  --secondary-spacing: 2em;
+    /* Colors */
+    --primary-bg-color: #272932;
+    --secondary-bg-color: #383A47;
+    --primary-color: #947EB0;
+    --secondary-color: #519879;
+    --accent-color: #FB8B24;
+  
+    /* Font */
+    --bold-font: 'HaltonBold', sans-serif;
+    --semiBold-font: 'Light', sans-serif;
+    --regular-font: 'HaltonRegular', sans-serif;
+    --light-font: 'HaltonLight', sans-serif;
+    --text-color: #ECF8F8;
+  
+    /* Margins */
+    --primary-spacing: 1em;
+    --secondary-spacing: 2em;
+    --tertiary-spacing: 3em; 
 }
+
+## Begin van de CSS 👔 
+
+
