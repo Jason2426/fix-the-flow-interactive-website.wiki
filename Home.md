@@ -1,7 +1,6 @@
-## Home 🏡 
+## Home Fix The Flow Micro Interactie 🏡 
 
-## Fix the flow micro interactie 
-
+> Hieronder kun je lezen hoe ik de DLC heb doorlopen voor het maken van een micro interactie.
 ### [1. Analyseren 🔍](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren)
 
 ### [2. Ontwerpen 🎨 ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Ontwerpen)
@@ -17,15 +16,3 @@
 ### [Opdracht User Interface 📝](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-User-Interface)
 
 ### [Opdracht Zero State 0️⃣ ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-Zero-State)
-
-##  Client Website improved
-
-### 
-
-### 
-
-### 
-
-### 
-
-###
