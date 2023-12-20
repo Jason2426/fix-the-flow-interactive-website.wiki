@@ -25,3 +25,5 @@ Duidelijke landingspage met een mooie hierarchie en een duidelijke call to actio
 Bij de microinteractie bijvoorbeeld een pijl toevoegen voor het openen en dichtmaken. 
 
 Design buttons : tekst kleiner maken voor meer ruimte. 
+
+Visuele hints toevoegen voor buttons.
