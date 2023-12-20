@@ -1,4 +1,4 @@
-## Home Fix The Flow Micro Interactie 🏡 
+## Fix The Flow Micro Interactie 🏡 
 
 > Hieronder kun je lezen hoe ik de DLC heb doorlopen voor het maken van een micro interactie.
 ### [1. Analyseren 🔍](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren)
