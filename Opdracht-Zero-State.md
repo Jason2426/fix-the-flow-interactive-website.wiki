@@ -26,4 +26,4 @@ Bij de microinteractie bijvoorbeeld een pijl toevoegen voor het openen en dichtm
 
 Design buttons : tekst kleiner maken voor meer ruimte. 
 
-Visuele hints toevoegen voor buttons. Eventueel hints met interactie 
+Visuele hints toevoegen voor buttons. Eventueel hints met interactie/animatie : maak knopje groter na een bepaalde tijd. 
