@@ -14,4 +14,4 @@
 
 ### [Opdracht User Interface 📝](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-User-Interface)
 
-### [Opdracht Zero State](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-Zero-State)
+### [Opdracht Zero State 0️⃣ ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-Zero-State)
