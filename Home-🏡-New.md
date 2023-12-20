@@ -1,6 +1,7 @@
 ## Welkom bij mijn Wiki voor dit project / All human website improved 🌀
  
 # Inhoud 🔢 
+> In dit project laat ik zien dat ik de DLC weer doorloop om een betere versie te maken van mijn vorige website [All human accessible website](https://jason2426.github.io/all-human-accessible-website/index.html) met nieuwe technieken zoals custom properties en een andere aanpak : Mobile First. 
 
 ### [Analyse 🕵️](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Analyseren-2)
 > In de analysefase beschrijf ik wat de opdracht is en wat de einddoelen zijn voor dit project !
