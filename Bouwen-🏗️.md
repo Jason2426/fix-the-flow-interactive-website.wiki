@@ -65,6 +65,36 @@ Na de HTML geschreven te hebben ben ik begonnen met het toevoegen van custom pro
     --tertiary-spacing: 3em; 
 }
 
-## Begin van de CSS 👔 
+``` 
 
+## Begin van CSS 👔 
+Voor de website ben ik begonnen met Mobile First omdat ik dit nog niet eerder had gedaan. Hieronder zie je het begin van de styling.
+``` css 
+  body {
+    background: var(--primary-bg-color);
+    font-family: var(--light-font);
+    color: var(--text-color);
+  }
+  
+  header {
+    display: flex;
+    justify-content: center;
+    margin: var(--secondary-spacing);
+  }
+  
+  logo {
+    font-family: var(--bold-font);
+    text-decoration: underline;
+    text-decoration-color: #23A8FE;
+    text-underline-offset: 0.35em;
+    text-decoration-thickness: 0.1em;
+  }
 
+.main-container {
+    background: var(--secondary-bg-color);
+    padding: var(--secondary-spacing);
+    border-radius: 1em;
+    margin: var(--secondary-spacing);
+  }
+
+``` 
