@@ -13,3 +13,7 @@ Ik kan duidelijk zien waar ik naar toe ga omdat er ook een duidelijke uitleg sta
 ### Feedback 
 
 Navigatiebar is heel duidelijk. Misschien de tekst omwisselen de bovenste vervangen met de onderste zodat het nog duidelijker is voor de gebruiker wat die gaat doen. 
+
+### 2de Jaars Daan Carstens 
+
+Kijken of je de feedback kunt verwerken in Figma. 
