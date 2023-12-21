@@ -42,4 +42,5 @@ Ik heb helaas niet voor elkaar gekregen om de button werkend te maken zoals hoe 
 
 
 ## Welke wil ik de volgende keer leren 🧑‍🎓 
-Ik zou mezelf nog meer willen uitdagen maar daarvoor moet ik de basis nog beter kunnen toepassen zoals Flexbox, grid en media queries waar ik nu al mee bezig ben. Daarnaast heb ik de workshops/lessen over Forms gemist en zou ik dit mezelf moeten aanleren. Progressive disclosure zou ik graag willen toepassen en leren op mijn volgende project. 
+Ik zou mezelf nog meer willen uitdagen met wat vettere designs niet te basic/simpel maar daarvoor moet ik de basis nog beter kunnen toepassen zoals Flexbox, Grid en Media queries waar ik nu al mee bezig ben. Daarnaast heb ik de workshops/lessen over Forms gemist en zou ik dit mezelf moeten aanleren. Progressive disclosure zou ik graag willen toepassen en leren op mijn volgende project. 
+
