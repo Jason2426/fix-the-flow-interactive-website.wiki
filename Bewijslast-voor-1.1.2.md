@@ -1,6 +1,6 @@
 # Welke principes en conventies heb ik toegepast 💼 
 
-> Zie hieronder voorbeelden
+> Zie hieronder voorbeelden van principes en conventies die ik heb toegepast.
 ### [UI Events 🎪 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Home-%F0%9F%8F%A1)
 > De opdracht met UI button events!
 
