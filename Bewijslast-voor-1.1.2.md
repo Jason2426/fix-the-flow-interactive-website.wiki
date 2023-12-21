@@ -31,11 +31,11 @@ Voor het project waar ik mee bezig was is het wel gelukt om een UI Event toe te 
 
 
 ## Welke zijn niet gelukt ❌ 
-* [Feedback and Feedforward] 
-Ik heb helaas niet voor elkaar gekregen om de button werkend te maken zoals hoe ik wilde.
-* [Progressive disclosure ]
-??
 
+[Feedback and Feedforward]
+Ik heb helaas niet voor elkaar gekregen om de button werkend te maken zoals hoe ik wilde. De buttons (SDGS) zouden meer informatie moeten geven als er op geklikt zou worden en dit is helemaal gelukt. 
+
+[Progressive disclosure]
 
 
 ***
