@@ -17,4 +17,4 @@
 
 ### [Opdracht Zero State 0️⃣ ](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Opdracht-Zero-State)
 
-### [Welke Principes ik heb opdracht](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Bewijslast-voor-1.1.2)
+### [Welke Principes ik toegepast](https://github.com/Jason2426/fix-the-flow-interactive-website/wiki/Bewijslast-voor-1.1.2)
