@@ -1,4 +1,4 @@
-## Welke principes en conventies heb ik toegepast 💼 
+# Welke principes en conventies heb ik toegepast 💼 
 
 > Zie hieronder voorbeelden
 ### [UI Events 🎪 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Home-%F0%9F%8F%A1)
@@ -26,10 +26,18 @@ De aangeboden principes en conventies die gelukt zijn
 
 Voor het project waar ik mee bezig was is het wel gelukt om een UI Event toe te passen op de buttons die ik op mijn scherm had. De button word groter als er op word geklikt en ik zou dat ook met een hover kunnen doen. Ik snap het principe van UI Events nu wel veelbetter aan de hand van het 3 stappenplan van JS. Ik zou nu ook zelf op andere projecten micro interacties kunnen maken met UI Events.
 
+
+***
+
+
 ## Welke zijn niet gelukt ❌ 
 * [Feedback and Feedforward] 
 Ik heb helaas niet voor elkaar gekregen om de button werkend te maken zoals hoe ik wilde.
 * [Progressive disclosure ]
 
+
+***
+
+
 ## Welke wil ik de volgende keer leren 🧑‍🎓 
-Ik zou de volgende keer willen leren hoe ik een volledig responsive navigatie zou kunnen maken aan de hand van JS (Burgermenu). Daarnaast heb ik de workshops/lessen over Forms gemist en zou ik dit mezelf moeten aanleren. 
+Ik zou mezelf nog meer willen uitdagen maar daarvoor moet ik de basis nog beter kunnen toepassen zoals Flexbox, grid en media queries waar ik nu al mee bezig ben. Daarnaast heb ik de workshops/lessen over Forms gemist en zou ik dit mezelf moeten aanleren. Progressive disclosure zou ik graag willen toepassen en leren op mijn volgende project. 
