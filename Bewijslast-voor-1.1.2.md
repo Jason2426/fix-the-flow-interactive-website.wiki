@@ -34,6 +34,8 @@ Voor het project waar ik mee bezig was is het wel gelukt om een UI Event toe te 
 * [Feedback and Feedforward] 
 Ik heb helaas niet voor elkaar gekregen om de button werkend te maken zoals hoe ik wilde.
 * [Progressive disclosure ]
+??
+
 
 
 ***
