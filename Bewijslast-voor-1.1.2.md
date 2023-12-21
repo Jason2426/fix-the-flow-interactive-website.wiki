@@ -6,4 +6,14 @@
 
 ### [CSS States]
 
-### 
+###  [classList]
+
+### [3 stappenplan van JS]
+
+### [Progressive disclosure ]
+
+## Welke zijn gelukt ✅ 
+
+## Welke zijn niet gelukt ❌ 
+
+## Welke wil ik de volgende keer leren 🧑‍🎓 
