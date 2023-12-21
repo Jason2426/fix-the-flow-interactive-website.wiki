@@ -24,7 +24,7 @@ De aangeboden principes en conventies die gelukt zijn
 * classList
 * 3 Stappenplan van JS
 
-Voor het project waar ik mee bezig was is het wel gelukt om een UI Event toe te passen op de buttons die ik op mijn scherm had. De button word groter als er op word geklikt en ik zou dat ook met een hover kunnen doen. Ik snap het principe van UI Events nu wel veelbetter aan de hand van het 3 stappenplan van JS. Ik zou nu ook zelf op andere projecten micro interacties kunnen maken met UI Events.
+Voor het project waar ik mee bezig was is het wel gelukt om een UI Event toe te passen op de buttons die ik op mijn scherm heb gezet. De button word groter als er op word geklikt en ik zou dat ook eventueel met een hover kunnen doen voor desktop. Ik snap het principe van UI Events nu al veel better als voorheen, aan de hand van het 3 stappenplan van JS. Ik zou nu ook zelf op andere projecten micro interacties kunnen maken met UI Events! Het gebruik van CSS states was niet zo spannend en al bekend, dit heb ik ook een beetje gebruikt.
 
 
 ***
