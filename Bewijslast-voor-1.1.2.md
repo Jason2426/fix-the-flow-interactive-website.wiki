@@ -1,25 +1,35 @@
-## Welke principes en conventies heb ik toegepast
+## Welke principes en conventies heb ik toegepast 💼 
 
+> Zie hieronder voorbeelden
 ### [UI Events 🎪 ](https://github.com/Jason2426/fix-the-flow-ui-events/wiki/Home-%F0%9F%8F%A1)
-> De opdracht met UI butten events.
-
-### [Feedback and Feedforward] 
+> De opdracht met UI button events!
 
 ### [CSS States](https://github.com/Jason2426/fix-the-flow-interactive-website/blob/51745b302ad446b176bc1a9f921c311f43e1d2f2/styles/styles.css#L185C1-L187C2)
-> Simpel voorbeeld van een CSS state
+> Voorbeeld van een CSS state!
 
-###  [classList]
+### [classList](https://github.com/Jason2426/fix-the-flow-ui-events/blob/952af843ed0f5f7c8506b7cc565e1909e889c7d0/assets/script/main.js#L20C1-L24)
+> Voorbeeld classlist!
 
-### [3 stappenplan van JS]
-
-### [Progressive disclosure ]
+### [3 stappenplan van JS](https://github.com/Jason2426/fix-the-flow-ui-events/blob/952af843ed0f5f7c8506b7cc565e1909e889c7d0/assets/script/main.js#L12-L16)
+> Voorbeeld gebruik stappenplan!
 
 
 ***
 
 
 ## Welke zijn gelukt ✅ 
+De aangeboden principes en conventies die gelukt zijn
+* UI Events 
+* CSS States
+* classList
+* 3 Stappenplan van JS
+
+Voor het project waar ik mee bezig was is het wel gelukt om een UI Event toe te passen op de buttons die ik op mijn scherm had. De button word groter als er op word geklikt en ik zou dat ook met een hover kunnen doen. Ik snap het principe van UI Events nu wel veelbetter aan de hand van het 3 stappenplan van JS. Ik zou nu ook zelf op andere projecten micro interacties kunnen maken met UI Events.
 
 ## Welke zijn niet gelukt ❌ 
+* [Feedback and Feedforward] 
+Ik heb helaas niet voor elkaar gekregen om de button werkend te maken zoals hoe ik wilde.
+* [Progressive disclosure ]
 
 ## Welke wil ik de volgende keer leren 🧑‍🎓 
+Ik zou de volgende keer willen leren hoe ik een volledig responsive navigatie zou kunnen maken aan de hand van JS (Burgermenu). Daarnaast heb ik de workshops/lessen over Forms gemist en zou ik dit mezelf moeten aanleren. 
