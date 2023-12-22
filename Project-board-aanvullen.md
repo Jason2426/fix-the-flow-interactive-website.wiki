@@ -11,11 +11,12 @@
 
 
 
-### Tops 👍 
+### Tops  👍 
 *  De landingspage is helder en duidelijk waar de gebruiker heen kan
 *  Tof dat je mobile first werkt!
 *  Mooi en simpel design (Let op whitespace)
-*  Strak design 👍 
+*  Strak en een klein beetje speels design (Michel Opdrachtgever)
+
 
 ### Design tips conclusie 🎨 
 
