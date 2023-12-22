@@ -20,5 +20,6 @@
 
 * Meer whitespace voor de mobiele versie
 * Button op de landingspage nog iets duidelijker maken (Bijvoorbeeld de tekst groter maken) 
+* SDG buttons zo goed mogelijk namaken zoals op de [SDG un goals](https://sdgs.un.org/goals) site met 
 
 
