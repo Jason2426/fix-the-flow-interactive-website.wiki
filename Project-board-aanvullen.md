@@ -12,7 +12,13 @@
 
 
 ### Tops 👍 
-*  De landingspage is helder, maar er is amper feedback over waar de gebruiker zich bevind
-*  Tof dat je mobile first werkt
+*  De landingspage is helder en duidelijk waar de gebruiker heen kan
+*  Tof dat je mobile first werkt!
 *  Mooi en simpel design (Let op whitespace)
+
+### Design tips conclusie 🎨 
+
+* Meer whitespace voor de mobiele versie
+* Button op de landingspage nog iets duidelijker maken (Bijvoorbeeld de tekst groter maken) 
+
 
