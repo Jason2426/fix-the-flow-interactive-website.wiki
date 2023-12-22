@@ -8,7 +8,7 @@
 * Je gebruikt geen hover-states (op de telefoon is dat ook lastig). Op desktop werkt de pagina goed. Er is geen logo, wel een tekst.
 * Zero-states: Niet heel duidelijk waar je begint en waar je bent, wel duidelijk wat je kunt doen.
 * Design your whitespace, er zit nu te weinig lucht tussen je elementen.
-* Logo maken en toevoegen.
+* Logo maken en verwerken in website.
 
 
 
